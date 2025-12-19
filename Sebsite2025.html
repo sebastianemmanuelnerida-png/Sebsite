@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sebsite Blog</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(180deg, #b9f5ff, #5bd9ff);
+    color: #003344;
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideLeft {
+    from { opacity: 0; transform: translateX(-60px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideRight {
+    from { opacity: 0; transform: translateX(60px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+}
+
+/* SECTION 1 */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px;
+    animation: fadeUp 1.2s ease forwards;
+}
+
+.hero-text {
+    max-width: 550px;
+    animation: slideLeft 1.2s ease forwards;
+}
+
+.hero-text h1 {
+    font-size: 80px;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.hero-img {
+    width: 500px;
+    animation: slideRight 1.2s ease forwards, float 4s ease-in-out infinite;
+}
+
+/* BUTTONS */
+.btn-platform {
+    background: white;
+    padding: 25px;
+    margin-top: 40px;
+    border-radius: 20px;
+    display: flex;
+    gap: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.btn {
+    padding: 12px 22px;
+    background: #66dafd;
+    color: #003344;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #5bff8c;
+    transform: translateY(-5px) scale(1.05);
+}
+
+/* TITLES */
+.section-title {
+    font-size: 56px;
+    padding: 60px 80px 20px;
+    animation: fadeUp 1s ease forwards;
+}
+
+/* PLATFORM */
+.platform {
+    background: white;
+    width: 90%;
+    margin: 0 auto 80px;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    animation: fadeUp 1.2s ease forwards;
+}
+
+.platform p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    text-align: justify;
+}
+
+/* IMAGE GRIDS */
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+.image-grid img {
+    width: 100%;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.image-grid img:hover {
+    transform: scale(1.08);
+}
+
+/* LANDSCAPE */
+.landscape {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.landscape img {
+    width: 48%;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.landscape img:hover {
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-img {
+        width: 90%;
+        margin-top: 40px;
+    }
+    .image-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* POP UP BTNS */
+
+.popup-bg {
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: rgba(0,0,0,0.5);
+        display: none;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* Popup Box */
+    .popup-box {
+        background: white;
+        padding: 20px 30px;
+        border-radius: 10px;
+        min-width: 250px;
+        text-align: center;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    }
+
+    .close-btn {
+        margin-top: 15px;
+        padding: 8px 16px;
+        background: #e74c3c;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    .close-btn:hover {
+        background: #c0392b;
+    }
+
+    .info-section {
+        margin: 40px 0;
+        text-align: center;
+    }
+
+    .info-section button {
+        padding: 12px 20px;
+        margin: 10px;
+        font-size: 16px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        background-color: #26bbe9;
+        color: white;
+        transition: 0.2s;
+    }
+
+    .info-section button:hover {
+        background-color: #50f5be;
+    }
+
+</style>
+</head>
+
+<body>
+
+<!-- SECTION 1 -->
+<section class="hero">
+    
+    <div class="hero-text">
+        <h1>Sebastian<br>Nerida</h1>
+        <p>Welcome to Seb's website blog for Fundamentals of Computing!</p>
+
+        <div class="btn-platform">
+            <a href="https://www.facebook.com/edward.obuga.2024" class="btn">The One For Me</a>
+            <a href="https://www.facebook.com/seb.nerida" class="btn">My Facebook</a>
+            <a href="https://www.instagram.com/sevv.ejoooo?igsh=ZmQyZHo3eW9wZWlj" class="btn">My Instagram</a>
+        </div>
+    </div>
+
+    <img src="img/seb.png" class="hero-img" alt="Hero Image">
+</section>
+
+<!-- SECTION 2 -->
+<h2 class="section-title">About Sebastian</h2>
+<div class="platform">
+    <p>
+         My name is Sebastian Emmanuel C. Nerida, born on September 12, 2007, in Oroquieta City, Misamis Occidental.
+           I am currently eighteen years old, and as a Virgo, I take pride in being organized, attentive to detail, and dedicated to the things I pursue.
+           As the youngest of two siblings and the third tallest in my family, I grew up surrounded by a supportive environment that shaped my personality, values, and interests.
+           My background and upbringing continue to influence who I am today and the goals I strive to achieve.
+
+Art has always been one of my strongest passions. I particularly enjoy creating portraits of my favorite characters, as well as people I feel comfortable and connected with.
+Beyond the visual arts, I also have a deep appreciation for sports such as badminton, chess, scrabble, and volleyball—activities that challenge both my strategic thinking and physical ability.
+When I am not sketching or practicing my craft, I often find myself scrolling through social media in search of inspiration, discovering new ideas to draw, or binge-watching series that spark creativity.
+These hobbies not only help me unwind, but also serve as sources of motivation and personal growth.
+
+At home, I am accompanied by two pairs of Shih Tzu mixes who bring an immeasurable amount of joy into my daily life. One pair consists of two female dogs, while the other includes both a male and a female.
+They are more than just pets—they are companions who continuously uplift me and remind me of the importance of compassion, responsibility, and love. Their presence gives me strength and encourages me to pursue the things I aspire to accomplish.
+Through this blog, I hope to share my experiences, interests, and creative journey with others who may find inspiration, connection, or simply enjoyment in the stories and ideas I post.
+
+    </p>
+
+    <div class="image-grid">
+        <img src="img/shigi.jpg" class="art-img" alt="Seb Art">
+        <img src="img/deku1.jpg" class="art-img" alt="Seb Art">
+        <img src="img/ed1.jpg" class="art-img" alt="Seb Art">
+        <img src="img/mirio.jpg" class="art-img" alt="Seb Art">
+        <img src="img/iida.jpg" class="art-img" alt="Seb Art">
+        <img src="img/ed2.jpg" class="art-img" alt="Seb Art">
+        <img src="img/deku2.jpg" class="art-img" alt="Seb Art">
+        <img src="img/victor.jpg" class="art-img" alt="Seb Art">
+        <img src="img/ed3.jpg" class="art-img" alt="Seb Art">
+        <img src="img/ric.jpg" class="art-img" alt="Seb Art">
+    </div>
+</div>
+
+<!-- ✅ SECTION 3 (1 ROW, 5 IMAGES) -->
+<h2 class="section-title">More Highlights</h2>
+<div class="platform">
+    <p>
+         I stand at 5'5" (167 cm) and have dark brown eyes, paired with short hair that naturally carries white highlights.
+           My facial features include three ectopic teeth—one on the upper left, another on the upper right, and the third on the lower right—giving my smile a distinctive character.
+           Although these traits make me unique, they have also shaped the way I view myself and the confidence I continue to build over time.
+
+One of the features I am more conscious about is my relatively long chin, which sometimes makes me hesitant during side-profile photos.
+I often find myself subtly covering it with my hand whenever someone takes a picture from that angle. Despite these insecurities,
+I have learned to appreciate the parts of myself that tell my story—such as my thick eyebrows, monolid eyes, and naturally moderate eyelashes.
+Each contributes to the appearance I present to the world and the identity I continue to understand as I grow older.
+
+If you see me on an ordinary day, you will likely notice the two rings I wear on both of my pinky fingers—each a different size and both gifted to me by my mother.
+They serve as sentimental reminders of family, grounding me wherever I go. I currently do not have any piercings, but I have been considering getting one in the future,
+perhaps later in college or once I feel prepared for the change. These small details, though simple, reflect my personal style, my connection to the people important to me,
+and how I continue to evolve both in appearance and in self-expression.   
+    </p>
+    <div class="image-grid">
+        <img src="img/seb2.jpg">
+        <img src="img/seb3.jpg">
+        <img src="img/seb4.jpg">
+        <img src="img/seb5.jpg">
+        <img src="img/seb6.jpg">
+    </div>
+</div>
+
+</body>
+</html>
+
+<!-- SECTION 4 -->
+<h2 class="section-title">Seb's Friends</h2>
+<div class="platform">
+    <p>
+    Being with friends changes everything. In their presence, life feels lighter,burdens soften, laughter comes easier, and silence is never empty. Through shared moments and unspoken understanding, they give meaning to even the simplest days. Wherever I stand, it is these connections, built on loyalty and shared experience, that remind me what truly makes life worth living.
+    </p>
+    <div class="landscape">
+        <img src="img/fg1.jpg">
+        <img src="img/fg2.jpg">
+    </div>
+</div>
+
+<!-- Popup Background -->
+</style>
+<div class="info-section">
+    <button onclick="showPopup('No Other Heart - Mac Demarco')">My Fav Music</button>
+    <button onclick="showPopup('I am currently 18 years old.')">My Age</button>
+    <button onclick="showPopup('Sebastian Emmanuel Calunsag Nerida')">Full Name</button>
+    <button onclick="showPopup('Seb, Bas, Sebas, Basti, Bastian, Tian.')">Nicknames</button>
+    <button onclick="showPopup('September 12, 2007')">Birthday</button>
+</div>
+
+<!-- Popup -->
+<div class="popup-bg" id="popup">
+    <div class="popup-box">
+        <p id="popup-text"></p>
+        <button class="close-btn" onclick="closePopup()">Close</button>
+    </div>
+</div>
+
+<script>
+    function showPopup(text) {
+        document.getElementById("popup-text").innerText = text;
+        document.getElementById("popup").style.display = "flex";
+    }
+
+    function closePopup() {
+        document.getElementById("popup").style.display = "none";
+    }
+</script>
